@@ -1,0 +1,773 @@
+﻿company,company_name,lob,lob_name,A,D,min_AY,max_AY,min_DY,max_DY,final_calendar_year,n_finite_incremental,n_negative_incremental,total_paid_incremental,total_cum_last
+10019,Overseas Partners Us Reins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,7144.0,7144.0
+10022,Agway Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,8134.0,8134.0
+10048,Hyundai Marine & Fire Ins Co Ltd,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,2343.0,2343.0
+10074,Martingale Natl Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,6842.0,6842.0
+10100,Proformance Ins Co (The),comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,53025.0,53025.0
+10308,Antilles Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,6518.0,6518.0
+10561,Catholic Relief Ins Co Of Amer,comauto,Commercial Auto,2,10,1998,1999,1,10,2008,20,0,0.0,0.0
+1066,Island Ins Cos Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,7,43206.0,43206.0
+10790,American Vehicle Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,7.0,7.0
+10859,First Nonprofit Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,8631.0,8631.0
+10894,United Grp Captive Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,3797.0,3797.0
+1090,Kentucky Farm Bureau Mut Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,32974.0,32974.0
+11037,Eveready Ins Co,comauto,Commercial Auto,7,10,1998,2004,1,10,2013,70,0,5124.0,5124.0
+11118,Federated Rural Electric Ins Corp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,61940.0,61940.0
+11126,Yasuda Fire & Marine Ins Co Of Amer,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,122286.0,122286.0
+11150,First Amer Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,14,82882.0,82882.0
+11231,Generali Us Branch,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,43042.0,43042.0
+11460,Homestead Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,311.0,311.0
+1279,American Modern Ins Grp Inc,comauto,Commercial Auto,2,10,1998,1999,1,10,2008,20,0,3604.0,3604.0
+12866,THE Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,36936.0,36936.0
+13420,Badger Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,238.0,238.0
+13439,Partners Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,6125.0,6125.0
+13501,Brethren Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,17050.0,17050.0
+13528,Brotherhood Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,47863.0,47863.0
+13587,Chicago Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,4248.0,4248.0
+13641,Colorado Farm Bureau Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,7273.0,7273.0
+13889,Farmers Mut Ins Co Of NE,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,3524.0,3524.0
+13943,Fitchburg Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,1817.0,1817.0
+14044,Goodville Mut Cas Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,4732.0,4732.0
+14176,Hastings Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,68385.0,68385.0
+14257,IMT Ins Co Mut,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,10921.0,10921.0
+14311,Interboro Mut Ind Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,4461.0,4461.0
+14320,Distributors Ins Co,comauto,Commercial Auto,4,10,1998,2001,1,10,2010,40,3,1210.0,1210.0
+14370,Lebanon Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,4928.0,4928.0
+14508,Michigan Millers Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,5032.0,5032.0
+14974,Pennsylvania Lumbermens Mut Ins,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,113565.0,113565.0
+15024,Preferred Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,17441.0,17441.0
+15199,Standard Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,1965.0,1965.0
+1538,Farmers Automobile Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,128110.0,128110.0
+15407,Wolverine Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,97.0,97.0
+15792,Underwriters At Lloyds London,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,13.0,13.0
+15911,American Mining Ins Co Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,451.0,451.0
+15997,Maine Mut Fire Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,10527.0,10527.0
+16411,Cooperative Mut Ins Co,comauto,Commercial Auto,4,10,1998,2001,1,10,2010,40,5,1681.0,1681.0
+16748,Elevators Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,2217.0,2217.0
+1716,Germania Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,4098.0,4098.0
+17299,Mennonite Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,874.0,874.0
+1767,State Farm Mut Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,1913206.0,1913206.0
+17884,German Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,1184.0,1184.0
+18163,Cooperativa D Seguros Multiples PR,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,34065.0,34065.0
+18309,Pioneer State Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,1040.0,1040.0
+18380,Pacific Ind Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,3016.0,3016.0
+18538,Bancinsure Inc,comauto,Commercial Auto,7,10,1998,2004,1,10,2013,70,2,2605.0,2605.0
+18686,Co-Operative Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,1355.0,1355.0
+18767,Church Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,151935.0,151935.0
+18791,Virginia Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,8332.0,8332.0
+19020,Bell United Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,33003.0,33003.0
+19780,Springfield Fire & Cas Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,493.0,493.0
+2003,United Services Automobile Asn Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,10,2484.0,2484.0
+20451,Midstates Rein Corp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+20690,New York Municipal Ins Reciprocal,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,13606.0,13606.0
+21172,Vanliner Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,177570.0,177570.0
+21270,Transit Mut Ins Corp Of WI,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,9256.0,9256.0
+2135,Erie Ins Exchange Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,1202605.0,1202605.0
+2143,Farmers Alliance Mut & Affiliates,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,58900.0,58900.0
+2208,Oklahoma Farm Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,20442.0,20442.0
+22390,Wellington Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,8057.0,8057.0
+23574,Midwest Family Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,6980.0,6980.0
+23663,National American Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,117316.0,117316.0
+25275,State-Wide Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,11655.0,11655.0
+2569,New York Marine & General Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,13665.0,13665.0
+25950,Casco Ind Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,1384.0,1384.0
+26077,Lancer Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,15,220366.0,220366.0
+2623,Canal Ins Co Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,1484372.0,1484372.0
+26433,Harco Natl Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,327751.0,327751.0
+26797,Housing Authority Rrg Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,19326.0,19326.0
+26905,Century-Natl Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,235762.0,235762.0
+27022,Wisconsin Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,2292.0,2292.0
+27065,Rockford Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,4607.0,4607.0
+2712,Pennsylvania Natl Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,406425.0,406425.0
+27499,Southwest General Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+27955,Commercial Risk Re-Ins Co,comauto,Commercial Auto,2,10,1998,1999,1,10,2008,20,0,10806.0,10806.0
+27980,Federated Natl Ins Co,comauto,Commercial Auto,4,10,1998,2001,1,10,2010,40,0,573.0,573.0
+28258,Continental Natl Ind Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,10656.0,10656.0
+28436,Farmers Union Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,3480.0,3480.0
+28535,Triangle Ins Co Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,4256.0,4256.0
+28550,Housing & Redevelopment Ins Exch,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,8191.0,8191.0
+28886,Transguard Ins Co Of Amer Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,177260.0,177260.0
+29297,Home State Cnty Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,10403.0,10403.0
+29378,Old American Cty Mut Fire Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,4352.0,4352.0
+29440,Mountain West Farm Bu Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,11838.0,11838.0
+3131,Aegis Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+31550,Haulers Ins Co Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,20,16357.0,16357.0
+31810,Middle States Ins Co Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,1649.0,1649.0
+32301,Nichido Fire & Marine Ins Co Ltd,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,8268.0,8268.0
+3240,NC Farm Bureau Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,7,100202.0,100202.0
+32514,Texas Hospital Ins Exch,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,132.0,132.0
+32670,Farmers Union Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,1518.0,1518.0
+32743,Alliance Mut Ins Co,comauto,Commercial Auto,7,10,1998,2004,1,10,2013,70,5,709.0,709.0
+32875,British Amer Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,3082.0,3082.0
+32930,Capacity Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,9.0,9.0
+337,California Cas Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,34.0,34.0
+34525,First American Specilaty Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+34606,Center Mut Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,353.0,353.0
+3492,Florists Mut Ins Grp,comauto,Commercial Auto,8,10,1998,2005,1,10,2014,80,1,50589.0,50589.0
+353,Celina Mut Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,19042.0,19042.0
+35408,Sirius Amer Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,74517.0,74517.0
+35483,Daily Underwriters Of Amer,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,14260.0,14260.0
+35904,Health Care Ind Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+36560,Service Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,2020.0,2020.0
+36684,Nonprofits Ins Assn Interins,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,3575.0,3575.0
+37036,Governmental Interins Exch,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,7004.0,7004.0
+37206,Contractors Bonding & Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,12757.0,12757.0
+37850,Pacific Specialty Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,710.0,710.0
+38300,Samsung Fire & Marine Ins Co Ltd,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,1816.0,1816.0
+38466,Evergreen USA RRG Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,938.0,938.0
+38644,Omega Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+38733,Alaska Nat Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,10,39297.0,39297.0
+388,Federal Ins Co Grp,comauto,Commercial Auto,9,10,1998,2006,1,10,2015,90,0,1096986.0,1096986.0
+38997,Nissan Fire & Marine Ins Co Us Br,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,673.0,673.0
+40568,Seguros Triples Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,69786.0,69786.0
+40800,American Sterling Ins Co,comauto,Commercial Auto,4,10,1998,2001,1,10,2010,40,0,0.0,0.0
+41300,American Resources Ins Co Inc,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,15561.0,15561.0
+41700,Southern Group Ind Inc,comauto,Commercial Auto,2,10,1998,1999,1,10,2008,20,1,33.0,33.0
+42552,Nova Cas Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,4868.0,4868.0
+42846,Atlantic Cas Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,2376.0,2376.0
+43265,Gramercy Ins Co,comauto,Commercial Auto,5,10,1998,2002,1,10,2011,50,0,126.0,126.0
+43354,San Antonio Reins Co,comauto,Commercial Auto,6,10,1998,2003,1,10,2012,60,0,0.0,0.0
+43494,American Hallmark Ins Co Of TX,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,18910.0,18910.0
+44091,Dowa Fire & Marine Ins Co Ltd Us Br,comauto,Commercial Auto,3,10,1998,2000,1,10,2009,30,0,124.0,124.0
+44130,Paratransit RRG Grp Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,9758.0,9758.0
+44415,Yel Co Ins,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,831.0,831.0
+44598,College Liability Ins Co Ltd RRG,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,7,1115.0,1115.0
+460,Buckeye Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,6,156.0,156.0
+4839,FL Farm Bureau Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,135397.0,135397.0
+5185,Grinnell Mut Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,76470.0,76470.0
+5320,Cameron Mut Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,8902.0,8902.0
+5690,Farmers Mtl Hail Ins Co Of Ia Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,24.0,24.0
+5940,American Contractors Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,25974.0,25974.0
+620,Employers Mut Co Of Des Moines,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,932780.0,932780.0
+6408,Mutual Benefit Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,32110.0,32110.0
+6459,Oregon Mut Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,1,15969.0,15969.0
+655,FM Global,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+671,Farm Bureau Of MI Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,10,62433.0,62433.0
+6777,Philadelphia Ind Ins Co & Aff,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,3,155320.0,155320.0
+6807,Amerisafe Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+6947,Tenn Farmers Mut,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,24296.0,24296.0
+7080,New Jersey Manufacturers Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,0,297760.0,297760.0
+715,West Bend Mut Ins Grp,comauto,Commercial Auto,3,10,1998,2000,1,10,2009,30,2,57213.0,57213.0
+8079,Columbia Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,4,123108.0,123108.0
+8281,Amguard Norguard & Eastguard Grp,comauto,Commercial Auto,5,10,1998,2002,1,10,2011,50,0,0.0,0.0
+833,Grange Ins Asn Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,5,47399.0,47399.0
+8427,Farm Bureau Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,19728.0,19728.0
+8559,Millers Mut Ins Assoc,comauto,Commercial Auto,7,10,1998,2004,1,10,2013,70,3,8543.0,8543.0
+8672,Protective Ins Grp,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,2,94072.0,94072.0
+9466,Lumber Ins Cos,comauto,Commercial Auto,3,10,1998,2000,1,10,2009,30,2,48552.0,48552.0
+965,Secura Ins Co,comauto,Commercial Auto,10,10,1998,2007,1,10,2016,100,8,103419.0,103419.0
+10019,Overseas Partners Us Reins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,263.0,263.0
+10115,Eastern Dentists Ins Co RRG,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,3,11045.0,11045.0
+10232,American Assoc Of Othodontists RRG,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,4,5476.0,5476.0
+10341,Controlled Risk Ins Co Of VT Inc,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,1,10160.0,10160.0
+10393,Texas Medical Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,3,2266.0,2266.0
+10697,MCIC VT Inc RRG,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,3,34856.0,34856.0
+10842,Franklin Cas Ins Co RRG,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,136.0,136.0
+11460,Homestead Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,3.0,3.0
+12260,Campmed Cas & Ind Co Inc MD,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,4,5787.0,5787.0
+13893,Community Blood Cntr Exch RRG,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,1,563.0,563.0
+1406,Nationwide Grp,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,3,41123.0,41123.0
+15792,Underwriters At Lloyds London,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+15865,NCMIC Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,5,159227.0,159227.0
+23663,National American Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+31429,Michigan Professional Ins Exch,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,39125.0,39125.0
+32301,Nichido Fire & Marine Ins Co Ltd,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,2,983.0,983.0
+32514,Texas Hospital Ins Exch,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,11855.0,11855.0
+33049,State Volunteer Mut Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,5,190679.0,190679.0
+33111,MHA Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,5,45115.0,45115.0
+35904,Health Care Ind Inc,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,2,1680982.0,1680982.0
+36072,National Guardian RRG Inc,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,1,5540.0,5540.0
+36234,Preferred Professional Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,6,25398.0,25398.0
+36277,Medical Mut Ins Co Of ME,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,3,42287.0,42287.0
+36676,Utah Medical Ins Assoc,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,5,52733.0,52733.0
+40568,Seguros Triples Inc,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,7097.0,7097.0
+40975,Dentists Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,6,25275.0,25275.0
+41467,Physicians Recip Insurers,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,2,1184700.0,1184700.0
+43656,Louisiana Med Mut Ins Co,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,2,45521.0,45521.0
+43770,Clinic Mut Ins Co RRG,medmal,Medical Malpractice,8,10,1998,2005,1,10,2014,80,0,10.0,10.0
+44504,California Healthcare Ins Co Inc,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,1,10918.0,10918.0
+669,Scpie Indemnity Co,medmal,Medical Malpractice,1,10,1998,1998,1,10,2007,10,1,135051.0,135051.0
+683,Promutual Grp,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,819491.0,819491.0
+7854,Markel Corp Grp,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,60446.0,60446.0
+841,Great Amer Grp,medmal,Medical Malpractice,10,10,1998,2007,1,10,2016,100,0,40.0,40.0
+10019,Overseas Partners Us Reins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,6163.0,6163.0
+10020,United Educators Ins RRG Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,197187.0,197187.0
+10022,Agway Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,692.0,692.0
+10048,Hyundai Marine & Fire Ins Co Ltd,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,1328.0,1328.0
+10069,Housing Authority Prop Ins Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,170.0,170.0
+10083,National Catholic RRG,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,71755.0,71755.0
+10100,Proformance Ins Co (The),othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,4215.0,4215.0
+10103,American Agricultural Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,15,100144.0,100144.0
+10115,Eastern Dentists Ins Co RRG,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,550.0,550.0
+10163,General Eastern Ski Ins RRG Inc,othliab,Other Liability,7,10,1998,2004,1,10,2013,70,0,560.0,560.0
+10308,Antilles Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,137.0,137.0
+10323,Farmers Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,179.0,179.0
+10341,Controlled Risk Ins Co Of VT Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,3.0,3.0
+10380,Leatherstocking Coop Ins  Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,132.0,132.0
+10561,Catholic Relief Ins Co Of Amer,othliab,Other Liability,2,10,1998,1999,1,10,2008,20,0,0.0,0.0
+10657,First Mercury Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,296279.0,296279.0
+1066,Island Ins Cos Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,11077.0,11077.0
+10720,Carolina Farmers Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,4.0,4.0
+1090,Kentucky Farm Bureau Mut Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,7,20260.0,20260.0
+11061,Farmers Fire Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,952.0,952.0
+11118,Federated Rural Electric Ins Corp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,151208.0,151208.0
+11126,Yasuda Fire & Marine Ins Co Of Amer,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,12,39847.0,39847.0
+11150,First Amer Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,11,60207.0,60207.0
+11231,Generali Us Branch,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,16746.0,16746.0
+11460,Homestead Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,1455.0,1455.0
+11932,Mid-Continent Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,11414.0,11414.0
+12260,Campmed Cas & Ind Co Inc MD,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,185.0,185.0
+1252,Penn Miller Grp,othliab,Other Liability,4,10,1998,2001,1,10,2010,40,2,4494.0,4494.0
+12645,Standard Cas Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,97.0,97.0
+1279,American Modern Ins Grp Inc,othliab,Other Liability,2,10,1998,1999,1,10,2008,20,1,17492.0,17492.0
+12866,THE Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,93974.0,93974.0
+13439,Partners Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,3245.0,3245.0
+13501,Brethren Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,7700.0,7700.0
+13528,Brotherhood Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,15,1050.0,1050.0
+13587,Chicago Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,56.0,56.0
+13641,Colorado Farm Bureau Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,667.0,667.0
+13668,Commercial Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,726.0,726.0
+13889,Farmers Mut Ins Co Of NE,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,1413.0,1413.0
+13919,Dryden Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,6686.0,6686.0
+13943,Fitchburg Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,7,494.0,494.0
+13994,Fremont Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,420.0,420.0
+14010,Crusader Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,9908.0,9908.0
+14044,Goodville Mut Cas Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,5007.0,5007.0
+14176,Hastings Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,9947.0,9947.0
+14257,IMT Ins Co Mut,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,30130.0,30130.0
+14320,Distributors Ins Co,othliab,Other Liability,4,10,1998,2001,1,10,2010,40,2,2097.0,2097.0
+14362,Kansas Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14370,Lebanon Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,2151.0,2151.0
+14427,Louisiana Farm Bureau Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14443,Madison Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14451,Marysville Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,343.0,343.0
+14508,Michigan Millers Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,2539.0,2539.0
+14605,Mississippi Farm Bureau Mut Ins Co,othliab,Other Liability,6,10,1998,2003,1,10,2012,60,0,0.0,0.0
+1473,Hochheim Prairie Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,18068.0,18068.0
+14753,Frederick Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,717.0,717.0
+14885,Northwest Gf Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,275.0,275.0
+14915,Otsego Mut Fire Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14974,Pennsylvania Lumbermens Mut Ins,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,52815.0,52815.0
+15024,Preferred Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,44868.0,44868.0
+15113,Security Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,1746.0,1746.0
+15148,Sheboygan Falls Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,363.0,363.0
+15172,Southern Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,149.0,149.0
+15199,Standard Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,217.0,217.0
+15210,Sterling Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,1184.0,1184.0
+15326,Utica First Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,402.0,402.0
+1538,Farmers Automobile Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,11590.0,11590.0
+15393,Wisconsin American Mut Ins Co,othliab,Other Liability,4,10,1998,2001,1,10,2010,40,0,68.0,68.0
+15407,Wolverine Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,1121.0,1121.0
+15571,Illinois Cas Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,30918.0,30918.0
+15768,Merced Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,339.0,339.0
+15865,NCMIC Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,423.0,423.0
+15911,American Mining Ins Co Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,447.0,447.0
+15997,Maine Mut Fire Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,2110.0,2110.0
+16373,Battle Creek Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,122.0,122.0
+16446,Farmers Ins Co of Flemington,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,6102.0,6102.0
+16748,Elevators Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,1.0,1.0
+16799,Wayne Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,1571.0,1571.0
+16888,Bedford Grange Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,146.0,146.0
+16985,Conemaugh Valley Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,89.0,89.0
+17043,Everett Cash Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,5115.0,5115.0
+17124,Farmers Mut Ins Co,othliab,Other Liability,9,10,1998,2006,1,10,2015,90,0,241.0,241.0
+1716,Germania Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,28641.0,28641.0
+17256,Hannahstown Mut Ins Co,othliab,Other Liability,9,10,1998,2006,1,10,2015,90,0,135.0,135.0
+17299,Mennonite Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,2264.0,2264.0
+17329,Juniata Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,202.0,202.0
+17450,Millville Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,1215.0,1215.0
+17469,Montour Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,110.0,110.0
+17485,Mutual Ins Co Of Lehigh Cnty,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,83.0,83.0
+17493,Nazareth Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,670.0,670.0
+17574,Patrons Mut Fire Assoc Of Nw PA,othliab,Other Liability,2,10,1998,1999,1,10,2008,20,0,1.0,1.0
+1767,State Farm Mut Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,3515482.0,3515482.0
+17701,Pymatuning Mut Fire Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,16.0,16.0
+18163,Cooperativa D Seguros Multiples PR,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,10558.0,10558.0
+18380,Pacific Ind Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,1695.0,1695.0
+18538,Bancinsure Inc,othliab,Other Liability,7,10,1998,2004,1,10,2013,70,0,50.0,50.0
+18686,Co-Operative Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,1738.0,1738.0
+18767,Church Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,13530.0,13530.0
+18791,Virginia Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,7,40.0,40.0
+19160,Old Lyme Ins Co Of RI Inc,othliab,Other Liability,2,10,1998,1999,1,10,2008,20,0,168.0,168.0
+1996,Universal Surety Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+2003,United Services Automobile Asn Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,342555.0,342555.0
+20690,New York Municipal Ins Reciprocal,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,49295.0,49295.0
+21172,Vanliner Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,9,17045.0,17045.0
+2135,Erie Ins Exchange Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,213699.0,213699.0
+2143,Farmers Alliance Mut & Affiliates,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,6021.0,6021.0
+22020,Wi Lawyers Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,471.0,471.0
+2208,Oklahoma Farm Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,6123.0,6123.0
+2259,Occidental Fire & Cas Co Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,5218.0,5218.0
+22900,Louisiana Pest Control Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,9858.0,9858.0
+23060,Tri-State Consumer Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+2348,Vermont Mut Ins Co Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,7319.0,7319.0
+23574,Midwest Family Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,288.0,288.0
+23663,National American Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,79095.0,79095.0
+23876,Mapfre Reins Corp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,33.0,33.0
+24660,Cumberland Cas & Surety Co,othliab,Other Liability,3,10,1998,2000,1,10,2009,30,4,8524.0,8524.0
+24830,Cities & Villages Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,10632.0,10632.0
+26077,Lancer Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,19,19164.0,19164.0
+2623,Canal Ins Co Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,77408.0,77408.0
+26433,Harco Natl Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,8,7264.0,7264.0
+26468,Southern Mut Church Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,11.0,11.0
+26760,Fulmont Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,2.0,2.0
+26797,Housing Authority Rrg Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,91883.0,91883.0
+26808,Gulf States Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,6340.0,6340.0
+26818,Midstate Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,276.0,276.0
+26824,Sublimity Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,67.0,67.0
+27022,Wisconsin Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,654.0,654.0
+27065,Rockford Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,15425.0,15425.0
+27278,Protection Mut Ins Co Of Littlestown,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,11.0,11.0
+27766,Missouri Valley Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,11.0,11.0
+27955,Commercial Risk Re-Ins Co,othliab,Other Liability,2,10,1998,1999,1,10,2008,20,2,8658.0,8658.0
+28134,Lutheran Mut Fire Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+28258,Continental Natl Ind Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,284.0,284.0
+28436,Farmers Union Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,3598.0,3598.0
+28550,Housing & Redevelopment Ins Exch,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,10247.0,10247.0
+28886,Transguard Ins Co Of Amer Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,5446.0,5446.0
+29440,Mountain West Farm Bu Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,1989.0,1989.0
+3000,Horace Mann Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,59406.0,59406.0
+30139,Mlba Limited Liability Pool,othliab,Other Liability,6,10,1998,2003,1,10,2012,60,2,3025.0,3025.0
+30317,Hanys Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,26413.0,26413.0
+30449,Madison Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,69.0,69.0
+30457,Southern MI Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+30651,Farmers Mut Of TN,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,940.0,940.0
+3085,Philadelphia CBSP Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,29858.0,29858.0
+31280,North American Ind Co,othliab,Other Liability,4,10,1998,2001,1,10,2010,40,0,0.0,0.0
+3131,Aegis Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,36.0,36.0
+31780,Maple Valley Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+31810,Middle States Ins Co Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,1.0,1.0
+32301,Nichido Fire & Marine Ins Co Ltd,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,21400.0,21400.0
+3240,NC Farm Bureau Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,7,32308.0,32308.0
+32670,Farmers Union Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,722.0,722.0
+32743,Alliance Mut Ins Co,othliab,Other Liability,7,10,1998,2004,1,10,2013,70,0,801.0,801.0
+32875,British Amer Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,8691.0,8691.0
+32930,Capacity Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,1004.0,1004.0
+33049,State Volunteer Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,565.0,565.0
+33111,MHA Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,58.0,58.0
+33499,Dorinco Rein Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,319561.0,319561.0
+337,California Cas Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,1.0,1.0
+34150,Florida Lawyers Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,330.0,330.0
+34525,First American Specilaty Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,9,8032.0,8032.0
+34606,Center Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,372.0,372.0
+3492,Florists Mut Ins Grp,othliab,Other Liability,8,10,1998,2005,1,10,2014,80,5,801.0,801.0
+35360,Gibraltar Natl Ins Co,othliab,Other Liability,2,10,1998,1999,1,10,2008,20,0,0.0,0.0
+35408,Sirius Amer Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,62228.0,62228.0
+35483,Daily Underwriters Of Amer,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+35866,Mid-Hudson Co-Operative Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,239.0,239.0
+35904,Health Care Ind Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+36013,Lawyers Mut Liab Ins Co Of NC,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,2398.0,2398.0
+36234,Preferred Professional Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,9,5566.0,5566.0
+36277,Medical Mut Ins Co Of ME,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,1719.0,1719.0
+36285,United Americas Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+36315,Farmers Mech Mut Fire Ins Of WV,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,1469.0,1469.0
+36340,Camico Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,3931.0,3931.0
+36684,Nonprofits Ins Assn Interins,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,9717.0,9717.0
+37052,Regis Ins Co,othliab,Other Liability,8,10,1998,2005,1,10,2014,80,1,2560.0,2560.0
+37206,Contractors Bonding & Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,99.0,99.0
+37800,Lg Ins Co Ltd Us Branch,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+38148,North Sea Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,990.0,990.0
+38300,Samsung Fire & Marine Ins Co Ltd,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,-89.0,-89.0
+38466,Evergreen USA RRG Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,12010.0,12010.0
+38644,Omega Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+38733,Alaska Nat Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,8,42681.0,42681.0
+38997,Nissan Fire & Marine Ins Co Us Br,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,2215.0,2215.0
+39381,Adriatic Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,102.0,102.0
+39861,Golden Bear Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,19180.0,19180.0
+40223,Baltica-Skandinavia Rein Co Of Amer,othliab,Other Liability,6,10,1998,2003,1,10,2012,60,0,0.0,0.0
+40568,Seguros Triples Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,14963.0,14963.0
+40800,American Sterling Ins Co,othliab,Other Liability,4,10,1998,2001,1,10,2010,40,0,0.0,0.0
+41068,National Fire & Cas Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,1969.0,1969.0
+41300,American Resources Ins Co Inc,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,4619.0,4619.0
+41459,Armed Forces Ins Exchange,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,5200.0,5200.0
+41467,Physicians Recip Insurers,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,17485.0,17485.0
+41580,Red Shield Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,9368.0,9368.0
+42439,Toa-Re Ins Co Of Amer,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,246249.0,246249.0
+42552,Nova Cas Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,26,12963.0,12963.0
+42749,Traders Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+42757,Agri General Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,10.0,10.0
+42846,Atlantic Cas Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,131532.0,131532.0
+42927,IL State Bar Assoc Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,683.0,683.0
+43265,Gramercy Ins Co,othliab,Other Liability,5,10,1998,2002,1,10,2011,50,0,16746.0,16746.0
+43354,San Antonio Reins Co,othliab,Other Liability,6,10,1998,2003,1,10,2012,60,1,241.0,241.0
+43826,Central Co-Operative Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,612.0,612.0
+43842,Finger Lakes Fire & Cas Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,35.0,35.0
+43850,Oswego County Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,480.0,480.0
+43915,Rainier Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,6533.0,6533.0
+44075,States Self-Insurers RRG,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,14574.0,14574.0
+44091,Dowa Fire & Marine Ins Co Ltd Us Br,othliab,Other Liability,3,10,1998,2000,1,10,2009,30,0,0.0,0.0
+44105,Ophthalmic Mut Ins Co RRG,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+44300,Tower Ins Co Of NY,othliab,Other Liability,8,10,1998,2005,1,10,2014,80,3,25925.0,25925.0
+44377,Halifax Mut Ins Co,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,39.0,39.0
+44598,College Liability Ins Co Ltd RRG,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,11,1705.0,1705.0
+460,Buckeye Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,12,3755.0,3755.0
+5185,Grinnell Mut Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,188865.0,188865.0
+5320,Cameron Mut Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,10414.0,10414.0
+5339,South Carolina Farm Bureau Mut,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,1.0,1.0
+558,Auto Club Ins Assn,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,7,4634.0,4634.0
+5690,Farmers Mtl Hail Ins Co Of Ia Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,7,9178.0,9178.0
+5940,American Contractors Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,12,67590.0,67590.0
+620,Employers Mut Co Of Des Moines,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,849265.0,849265.0
+6408,Mutual Benefit Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,1,839.0,839.0
+6459,Oregon Mut Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,16627.0,16627.0
+669,Scpie Indemnity Co,othliab,Other Liability,1,10,1998,1998,1,10,2007,10,0,266.0,266.0
+671,Farm Bureau Of MI Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,9468.0,9468.0
+6777,Philadelphia Ind Ins Co & Aff,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,109332.0,109332.0
+6807,Amerisafe Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,7,10507.0,10507.0
+683,Promutual Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,10864.0,10864.0
+6947,Tenn Farmers Mut,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,4,38998.0,38998.0
+7080,New Jersey Manufacturers Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,4163.0,4163.0
+715,West Bend Mut Ins Grp,othliab,Other Liability,3,10,1998,2000,1,10,2009,30,0,29670.0,29670.0
+7625,Franklin Mut Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,25591.0,25591.0
+8001,Residence Mut Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+8079,Columbia Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,6,23699.0,23699.0
+8281,Amguard Norguard & Eastguard Grp,othliab,Other Liability,5,10,1998,2002,1,10,2011,50,0,0.0,0.0
+833,Grange Ins Asn Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,2,18829.0,18829.0
+8427,Farm Bureau Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,3,877.0,877.0
+8672,Protective Ins Grp,othliab,Other Liability,10,10,1998,2007,1,10,2016,100,5,145999.0,145999.0
+9466,Lumber Ins Cos,othliab,Other Liability,3,10,1998,2000,1,10,2009,30,3,734.0,734.0
+10007,Nevada General Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,2,52762.0,52762.0
+10019,Overseas Partners Us Reins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,6,51435.0,51435.0
+10022,Agway Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,55077.0,55077.0
+10049,All Nation Ins Co,ppauto,Private Passenger Auto,4,10,1998,2001,1,10,2010,40,0,290.0,290.0
+10204,Consumers Ins Usa Inc,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,9,27230.0,27230.0
+10308,Antilles Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,2,277.0,277.0
+10336,Usauto Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,267065.0,267065.0
+1066,Island Ins Cos Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,113218.0,113218.0
+10783,Cornerstone Natl Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,6,76406.0,76406.0
+10790,American Vehicle Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,76705.0,76705.0
+1090,Kentucky Farm Bureau Mut Ins Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,1823807.0,1823807.0
+11037,Eveready Ins Co,ppauto,Private Passenger Auto,7,10,1998,2004,1,10,2013,70,1,43329.0,43329.0
+11126,Yasuda Fire & Marine Ins Co Of Amer,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,7722.0,7722.0
+11150,First Amer Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,20,4271.0,4271.0
+11231,Generali Us Branch,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,69251.0,69251.0
+11460,Homestead Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+12360,Ocean Harbor Cas Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,10,240266.0,240266.0
+1252,Penn Miller Grp,ppauto,Private Passenger Auto,4,10,1998,2001,1,10,2010,40,0,895.0,895.0
+1279,American Modern Ins Grp Inc,ppauto,Private Passenger Auto,2,10,1998,1999,1,10,2008,20,1,2511.0,2511.0
+13285,Allegheny Cas Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+13420,Badger Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,92833.0,92833.0
+13439,Partners Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,23598.0,23598.0
+13501,Brethren Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,96023.0,96023.0
+13528,Brotherhood Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,6044.0,6044.0
+13587,Chicago Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,10,11744.0,11744.0
+13595,Spartan Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,14,12565.0,12565.0
+13641,Colorado Farm Bureau Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,90061.0,90061.0
+13781,US Lloyds Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,6,10722.0,10722.0
+13889,Farmers Mut Ins Co Of NE,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,198791.0,198791.0
+13943,Fitchburg Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,67391.0,67391.0
+14044,Goodville Mut Cas Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,73874.0,73874.0
+14176,Hastings Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,2,208632.0,208632.0
+14257,IMT Ins Co Mut,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,134240.0,134240.0
+14281,Inland Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14311,Interboro Mut Ind Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,182108.0,182108.0
+14370,Lebanon Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,2447.0,2447.0
+14443,Madison Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,15,107698.0,107698.0
+14550,Wea Prop & Cas Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,15712.0,15712.0
+14885,Northwest Gf Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,271.0,271.0
+15024,Preferred Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,169056.0,169056.0
+15172,Southern Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,15319.0,15319.0
+15199,Standard Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,102119.0,102119.0
+15210,Sterling Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,8149.0,8149.0
+1538,Farmers Automobile Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,471907.0,471907.0
+15393,Wisconsin American Mut Ins Co,ppauto,Private Passenger Auto,4,10,1998,2001,1,10,2010,40,1,10892.0,10892.0
+15407,Wolverine Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,36311.0,36311.0
+15997,Maine Mut Fire Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,97067.0,97067.0
+16373,Battle Creek Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,8587.0,8587.0
+16799,Wayne Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,10,28191.0,28191.0
+1716,Germania Ins Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,15,180357.0,180357.0
+17299,Mennonite Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,1699.0,1699.0
+1767,State Farm Mut Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,114859454.0,114859454.0
+17884,German Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,12,22151.0,22151.0
+18163,Cooperativa D Seguros Multiples PR,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,182718.0,182718.0
+18309,Pioneer State Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,103147.0,103147.0
+18380,Pacific Ind Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,11057.0,11057.0
+18538,Bancinsure Inc,ppauto,Private Passenger Auto,7,10,1998,2004,1,10,2013,70,0,61.0,61.0
+18686,Co-Operative Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,26831.0,26831.0
+18791,Virginia Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,11,49682.0,49682.0
+19020,Bell United Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,2,6021.0,6021.0
+19119,National Unity Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,19001.0,19001.0
+19780,Springfield Fire & Cas Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,2247.0,2247.0
+2003,United Services Automobile Asn Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,19307440.0,19307440.0
+20430,Harbor Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,19523.0,19523.0
+20800,Southland Lloyds Ins Co,ppauto,Private Passenger Auto,7,10,1998,2004,1,10,2013,70,6,127.0,127.0
+21172,Vanliner Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,4817.0,4817.0
+2143,Farmers Alliance Mut & Affiliates,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,88766.0,88766.0
+2208,Oklahoma Farm Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,6,430531.0,430531.0
+22390,Wellington Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,1890.0,1890.0
+2259,Occidental Fire & Cas Co Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,10,78119.0,78119.0
+23574,Midwest Family Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,38282.0,38282.0
+23663,National American Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,58.0,58.0
+23876,Mapfre Reins Corp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,58254.0,58254.0
+25275,State-Wide Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,173253.0,173253.0
+25755,Peachtree Cas Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,40111.0,40111.0
+26077,Lancer Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,34419.0,34419.0
+26808,Gulf States Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,12,25828.0,25828.0
+26905,Century-Natl Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,26267.0,26267.0
+27022,Wisconsin Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,100576.0,100576.0
+27065,Rockford Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,44583.0,44583.0
+27499,Southwest General Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,2606.0,2606.0
+27766,Missouri Valley Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,3184.0,3184.0
+27980,Federated Natl Ins Co,ppauto,Private Passenger Auto,4,10,1998,2001,1,10,2010,40,1,36427.0,36427.0
+29297,Home State Cnty Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,11531.0,11531.0
+29378,Old American Cty Mut Fire Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,2,12239.0,12239.0
+29440,Mountain West Farm Bu Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,160922.0,160922.0
+31062,IFA Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,186718.0,186718.0
+3131,Aegis Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,33647.0,33647.0
+31550,Haulers Ins Co Inc,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,30,61984.0,61984.0
+31810,Middle States Ins Co Inc,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,12,12314.0,12314.0
+32301,Nichido Fire & Marine Ins Co Ltd,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,7714.0,7714.0
+32387,Star Cas Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,56253.0,56253.0
+3240,NC Farm Bureau Ins Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,1306133.0,1306133.0
+32743,Alliance Mut Ins Co,ppauto,Private Passenger Auto,7,10,1998,2004,1,10,2013,70,6,1333.0,1333.0
+33499,Dorinco Rein Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,9,616999.0,616999.0
+33545,Seminole Cas Ins Co,ppauto,Private Passenger Auto,4,10,1998,2001,1,10,2010,40,1,19855.0,19855.0
+34509,Rider Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,6,26842.0,26842.0
+34525,First American Specilaty Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,4799.0,4799.0
+34592,Nodak Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,10,75913.0,75913.0
+34606,Center Mut Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,6,25890.0,25890.0
+3492,Florists Mut Ins Grp,ppauto,Private Passenger Auto,8,10,1998,2005,1,10,2014,80,0,19.0,19.0
+35173,Agency Ins Co Of MD Inc,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,14,87811.0,87811.0
+353,Celina Mut Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,27,98818.0,98818.0
+35408,Sirius Amer Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,25005.0,25005.0
+37028,New Jersey Citizens United Rcp Exch,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,5,145693.0,145693.0
+37486,National Automotive Ins,ppauto,Private Passenger Auto,9,10,1998,2006,1,10,2015,90,7,42797.0,42797.0
+37850,Pacific Specialty Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,57915.0,57915.0
+388,Federal Ins Co Grp,ppauto,Private Passenger Auto,9,10,1998,2006,1,10,2015,90,0,1450553.0,1450553.0
+38997,Nissan Fire & Marine Ins Co Us Br,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,1304.0,1304.0
+39381,Adriatic Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+40223,Baltica-Skandinavia Rein Co Of Amer,ppauto,Private Passenger Auto,6,10,1998,2003,1,10,2012,60,0,0.0,0.0
+40550,Pacific Pioneer Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,12,20616.0,20616.0
+40568,Seguros Triples Inc,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,14139.0,14139.0
+40720,Interstate Auto Ins Co Inc,ppauto,Private Passenger Auto,5,10,1998,2002,1,10,2011,50,2,5646.0,5646.0
+41041,Auto Club South Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,95209.0,95209.0
+41459,Armed Forces Ins Exchange,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,2,8618.0,8618.0
+41700,Southern Group Ind Inc,ppauto,Private Passenger Auto,2,10,1998,1999,1,10,2008,20,0,5594.0,5594.0
+42439,Toa-Re Ins Co Of Amer,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,116621.0,116621.0
+42552,Nova Cas Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,9,5105.0,5105.0
+42749,Traders Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,4,43157.0,43157.0
+42846,Atlantic Cas Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,222.0,222.0
+43,IDS Property Cas Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,1143102.0,1143102.0
+43354,San Antonio Reins Co,ppauto,Private Passenger Auto,6,10,1998,2003,1,10,2012,60,0,0.0,0.0
+43494,American Hallmark Ins Co Of TX,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,69701.0,69701.0
+460,Buckeye Ins Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,11,45824.0,45824.0
+4839,FL Farm Bureau Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,3446399.0,3446399.0
+5185,Grinnell Mut Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,2,346638.0,346638.0
+5320,Cameron Mut Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,9,64442.0,64442.0
+5690,Farmers Mtl Hail Ins Co Of Ia Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,8,31416.0,31416.0
+620,Employers Mut Co Of Des Moines,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,7,437152.0,437152.0
+671,Farm Bureau Of MI Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,3,572844.0,572844.0
+6807,Amerisafe Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+692,Wawanesa Ins Grp,ppauto,Private Passenger Auto,4,10,1998,2001,1,10,2010,40,10,221983.0,221983.0
+6947,Tenn Farmers Mut,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,1567259.0,1567259.0
+7080,New Jersey Manufacturers Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,3080786.0,3080786.0
+715,West Bend Mut Ins Grp,ppauto,Private Passenger Auto,3,10,1998,2000,1,10,2009,30,8,75739.0,75739.0
+7480,Star Ins Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,0,24086.0,24086.0
+7676,Pennsylvania Mfg Asn Ins Co,ppauto,Private Passenger Auto,3,10,1998,2000,1,10,2009,30,1,3589.0,3589.0
+8427,Farm Bureau Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,15,235961.0,235961.0
+8559,Millers Mut Ins Assoc,ppauto,Private Passenger Auto,7,10,1998,2004,1,10,2013,70,4,52347.0,52347.0
+8672,Protective Ins Grp,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,25,131315.0,131315.0
+9466,Lumber Ins Cos,ppauto,Private Passenger Auto,3,10,1998,2000,1,10,2009,30,0,0.0,0.0
+965,Secura Ins Co,ppauto,Private Passenger Auto,10,10,1998,2007,1,10,2016,100,1,175567.0,175567.0
+10019,Overseas Partners Us Reins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,8.0,8.0
+10048,Hyundai Marine & Fire Ins Co Ltd,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+10308,Antilles Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,330.0,330.0
+10380,Leatherstocking Coop Ins  Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+1066,Island Ins Cos Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,2,15856.0,15856.0
+11126,Yasuda Fire & Marine Ins Co Of Amer,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,10,18356.0,18356.0
+11487,Imperial Cas & Ind Co,prodliab,Products Liability,3,10,1998,2000,1,10,2009,30,0,0.0,0.0
+11568,Constitutional Cas Co,prodliab,Products Liability,3,10,1998,2000,1,10,2009,30,0,17.0,17.0
+12260,Campmed Cas & Ind Co Inc MD,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,6180.0,6180.0
+1236,Shelter Ins Cos Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,145.0,145.0
+1252,Penn Miller Grp,prodliab,Products Liability,4,10,1998,2001,1,10,2010,40,1,2656.0,2656.0
+1279,American Modern Ins Grp Inc,prodliab,Products Liability,2,10,1998,1999,1,10,2008,20,0,0.0,0.0
+13439,Partners Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,874.0,874.0
+13528,Brotherhood Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+13587,Chicago Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14044,Goodville Mut Cas Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,86.0,86.0
+14257,IMT Ins Co Mut,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,4,1115.0,1115.0
+14370,Lebanon Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14508,Michigan Millers Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,19.0,19.0
+15024,Preferred Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,75.0,75.0
+1538,Farmers Automobile Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,5,2476.0,2476.0
+15571,Illinois Cas Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+15792,Underwriters At Lloyds London,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,730.0,730.0
+16446,Farmers Ins Co of Flemington,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+1767,State Farm Mut Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,843.0,843.0
+17884,German Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,2,21.0,21.0
+18163,Cooperativa D Seguros Multiples PR,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,4.0,4.0
+18309,Pioneer State Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+18791,Virginia Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,4,34.0,34.0
+2003,United Services Automobile Asn Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,5843.0,5843.0
+2143,Farmers Alliance Mut & Affiliates,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,645.0,645.0
+2348,Vermont Mut Ins Co Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+23663,National American Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,4,5884.0,5884.0
+248,Atlantic Mut Grp,prodliab,Products Liability,3,10,1998,2000,1,10,2009,30,3,4631.0,4631.0
+26433,Harco Natl Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+26760,Fulmont Mut Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+2712,Pennsylvania Natl Ins Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,55178.0,55178.0
+28258,Continental Natl Ind Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+32301,Nichido Fire & Marine Ins Co Ltd,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,2,4091.0,4091.0
+33499,Dorinco Rein Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,4,27429.0,27429.0
+337,California Cas Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+353,Celina Mut Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,4,2980.0,2980.0
+35408,Sirius Amer Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,4,1114.0,1114.0
+36684,Nonprofits Ins Assn Interins,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,14.0,14.0
+37206,Contractors Bonding & Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,9,208.0,208.0
+38237,American Country Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,1.0,1.0
+38300,Samsung Fire & Marine Ins Co Ltd,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,11,11165.0,11165.0
+38733,Alaska Nat Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,10,751.0,751.0
+388,Federal Ins Co Grp,prodliab,Products Liability,9,10,1998,2006,1,10,2015,90,1,960384.0,960384.0
+44091,Dowa Fire & Marine Ins Co Ltd Us Br,prodliab,Products Liability,3,10,1998,2000,1,10,2009,30,0,10.0,10.0
+4790,First Fncl Ins Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+4839,FL Farm Bureau Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+5185,Grinnell Mut Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,18055.0,18055.0
+620,Employers Mut Co Of Des Moines,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,70031.0,70031.0
+6459,Oregon Mut Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,4200.0,4200.0
+667,Everest Reins Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,2,10221.0,10221.0
+6980,North Star Co,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,3044.0,3044.0
+7080,New Jersey Manufacturers Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+715,West Bend Mut Ins Grp,prodliab,Products Liability,3,10,1998,2000,1,10,2009,30,2,3927.0,3927.0
+7498,Scor Reins Co Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,2,9353.0,9353.0
+7625,Franklin Mut Ins Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,0,33.0,33.0
+78,Federated Mut Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,137630.0,137630.0
+7838,RLI Ins Co Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,4,23896.0,23896.0
+8079,Columbia Ins Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,3,1249.0,1249.0
+8281,Amguard Norguard & Eastguard Grp,prodliab,Products Liability,5,10,1998,2002,1,10,2011,50,0,0.0,0.0
+833,Grange Ins Asn Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,2,262.0,262.0
+8559,Millers Mut Ins Assoc,prodliab,Products Liability,7,10,1998,2004,1,10,2013,70,1,1699.0,1699.0
+86,Allstate Ins Co Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,1,27708.0,27708.0
+9466,Lumber Ins Cos,prodliab,Products Liability,3,10,1998,2000,1,10,2009,30,0,0.0,0.0
+9571,American Re Grp,prodliab,Products Liability,10,10,1998,2007,1,10,2016,100,14,26181.0,26181.0
+10011,Mada Ins Exchange,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,14620.0,14620.0
+10022,Agway Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+10048,Hyundai Marine & Fire Ins Co Ltd,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,3,1813.0,1813.0
+10074,Martingale Natl Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,37035.0,37035.0
+10191,MO Employers Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,638724.0,638724.0
+10385,FFVA Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,307501.0,307501.0
+10520,Care West Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,65405.0,65405.0
+10561,Catholic Relief Ins Co Of Amer,wkcomp,Workers Compensation,2,10,1998,1999,1,10,2008,20,0,0.0,0.0
+10657,First Mercury Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+10659,Diamond Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,192709.0,192709.0
+1066,Island Ins Cos Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,104646.0,104646.0
+10699,Florida Hospitality Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,276650.0,276650.0
+10709,Goldstreet Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+10781,Hawaii Employers Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,3,194648.0,194648.0
+10800,NHC Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,55325.0,55325.0
+10859,First Nonprofit Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,9,20286.0,20286.0
+10874,GA Resaurant Mut Captive Ins Co,wkcomp,Workers Compensation,3,10,1998,2000,1,10,2009,30,2,2434.0,2434.0
+1090,Kentucky Farm Bureau Mut Ins Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,2.0,2.0
+11126,Yasuda Fire & Marine Ins Co Of Amer,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,215025.0,215025.0
+11231,Generali Us Branch,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+11347,State Fund Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,519640.0,519640.0
+11460,Homestead Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,-1890.0,-1890.0
+11703,Lackawanna Cas Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,153840.0,153840.0
+12297,Petroleum Cas Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,8542.0,8542.0
+1236,Shelter Ins Cos Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+1252,Penn Miller Grp,wkcomp,Workers Compensation,4,10,1998,2001,1,10,2010,40,3,10190.0,10190.0
+13439,Partners Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,10532.0,10532.0
+13501,Brethren Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,20639.0,20639.0
+13528,Brotherhood Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,75137.0,75137.0
+13587,Chicago Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+13641,Colorado Farm Bureau Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+13943,Fitchburg Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,6,1666.0,1666.0
+13994,Fremont Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,666.0,666.0
+14044,Goodville Mut Cas Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+14176,Hastings Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,183848.0,183848.0
+14257,IMT Ins Co Mut,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,31050.0,31050.0
+14320,Distributors Ins Co,wkcomp,Workers Compensation,4,10,1998,2001,1,10,2010,40,3,1356.0,1356.0
+14370,Lebanon Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,4,5251.0,5251.0
+14508,Michigan Millers Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,3,101223.0,101223.0
+14575,Millers Capital Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,9163.0,9163.0
+14974,Pennsylvania Lumbermens Mut Ins,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,47994.0,47994.0
+15024,Preferred Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+15148,Sheboygan Falls Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,347.0,347.0
+15199,Standard Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,909.0,909.0
+15334,Utilities Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,3,4758.0,4758.0
+1538,Farmers Automobile Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,265397.0,265397.0
+15393,Wisconsin American Mut Ins Co,wkcomp,Workers Compensation,4,10,1998,2001,1,10,2010,40,2,849.0,849.0
+15792,Underwriters At Lloyds London,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+15911,American Mining Ins Co Inc,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,8510.0,8510.0
+16446,Farmers Ins Co of Flemington,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,7,8425.0,8425.0
+1767,State Farm Mut Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,1443297.0,1443297.0
+18309,Pioneer State Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,6647.0,6647.0
+18380,Pacific Ind Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,3,5027.0,5027.0
+18538,Bancinsure Inc,wkcomp,Workers Compensation,7,10,1998,2004,1,10,2013,70,1,14918.0,14918.0
+18767,Church Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,242146.0,242146.0
+18791,Virginia Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,731.0,731.0
+20451,Midstates Rein Corp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+21172,Vanliner Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,143918.0,143918.0
+2135,Erie Ins Exchange Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,1494628.0,1494628.0
+2143,Farmers Alliance Mut & Affiliates,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+22635,Discovery Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,6,37206.0,37206.0
+22900,Louisiana Pest Control Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,1362.0,1362.0
+23108,Lumbermens Underwriting Alliance,wkcomp,Workers Compensation,8,10,1998,2005,1,10,2014,80,2,220792.0,220792.0
+23140,Associated Industries Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,11,238598.0,238598.0
+23574,Midwest Family Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,4,11539.0,11539.0
+23663,National American Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,113479.0,113479.0
+23876,Mapfre Reins Corp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+24017,Beacon Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,4,763954.0,763954.0
+24619,Transportation Cas Ins Co,wkcomp,Workers Compensation,3,10,1998,2000,1,10,2009,30,1,6554.0,6554.0
+2623,Canal Ins Co Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,10,53959.0,53959.0
+26433,Harco Natl Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,47054.0,47054.0
+26956,Wisconsin Cnty Mut Ins Corp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,8,14866.0,14866.0
+27065,Rockford Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+2712,Pennsylvania Natl Ins Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,624565.0,624565.0
+27529,Laundry Owners Mut Liab Ins Asn,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,8,18575.0,18575.0
+27626,Firstcomp Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,10,256589.0,256589.0
+27905,NLC Mut Ins Co,wkcomp,Workers Compensation,8,10,1998,2005,1,10,2014,80,0,1742.0,1742.0
+27955,Commercial Risk Re-Ins Co,wkcomp,Workers Compensation,2,10,1998,1999,1,10,2008,20,1,82509.0,82509.0
+28258,Continental Natl Ind Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,11143.0,11143.0
+28886,Transguard Ins Co Of Amer Inc,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,37880.0,37880.0
+3000,Horace Mann Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+3034,Preferred Risk Mut Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,184201.0,184201.0
+30589,Capital City Ins Co Inc,wkcomp,Workers Compensation,3,10,1998,2000,1,10,2009,30,4,23071.0,23071.0
+31658,Zurich Ins (Guam) Inc,wkcomp,Workers Compensation,9,10,1998,2007,1,10,2016,90,0,0.0,0.0
+31780,Maple Valley Mut Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,7,276.0,276.0
+32005,Employers Security Ins Co,wkcomp,Workers Compensation,6,10,1998,2003,1,10,2012,60,1,48943.0,48943.0
+3240,NC Farm Bureau Ins Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,10,82900.0,82900.0
+32875,British Amer Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,7,2116.0,2116.0
+33111,MHA Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,-4116.0,-4116.0
+33499,Dorinco Rein Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,14574.0,14574.0
+337,California Cas Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,12,13138.0,13138.0
+34576,Workers Comp Exch,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,35232.0,35232.0
+35009,Financial Cas & Surety Inc,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,33.0,33.0
+353,Celina Mut Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,6839.0,6839.0
+35408,Sirius Amer Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,3,50116.0,50116.0
+35904,Health Care Ind Inc,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+36790,Springfield Ins Co Inc,wkcomp,Workers Compensation,9,10,1998,2006,1,10,2015,90,1,108541.0,108541.0
+37370,Associated Loggers Exch,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,34261.0,34261.0
+38300,Samsung Fire & Marine Ins Co Ltd,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,3,3348.0,3348.0
+38644,Omega Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+38687,Alaska Timber Ins Exchange,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,28546.0,28546.0
+38733,Alaska Nat Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,456542.0,456542.0
+388,Federal Ins Co Grp,wkcomp,Workers Compensation,9,10,1998,2006,1,10,2015,90,1,2173987.0,2173987.0
+38997,Nissan Fire & Marine Ins Co Us Br,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,2864.0,2864.0
+40126,Umialik Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,9431.0,9431.0
+41300,American Resources Ins Co Inc,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,20388.0,20388.0
+41394,Benchmark Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,48840.0,48840.0
+41580,Red Shield Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,1721.0,1721.0
+42439,Toa-Re Ins Co Of Amer,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,434.0,434.0
+43915,Rainier Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,1656.0,1656.0
+44091,Dowa Fire & Marine Ins Co Ltd Us Br,wkcomp,Workers Compensation,3,10,1998,2000,1,10,2009,30,0,201.0,201.0
+44300,Tower Ins Co Of NY,wkcomp,Workers Compensation,8,10,1998,2005,1,10,2014,80,7,10565.0,10565.0
+460,Buckeye Ins Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+4839,FL Farm Bureau Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+5010,Capitol Transamerican Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,390274.0,390274.0
+5185,Grinnell Mut Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,162395.0,162395.0
+5940,American Contractors Ins Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,4,209778.0,209778.0
+6408,Mutual Benefit Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,69831.0,69831.0
+655,FM Global,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+671,Farm Bureau Of MI Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,2,113631.0,113631.0
+6807,Amerisafe Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,6,1048575.0,1048575.0
+7080,New Jersey Manufacturers Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,2259381.0,2259381.0
+711,Patrons Grp,wkcomp,Workers Compensation,1,10,1998,1998,1,10,2007,10,0,0.0,0.0
+715,West Bend Mut Ins Grp,wkcomp,Workers Compensation,3,10,1998,2000,1,10,2009,30,3,125736.0,125736.0
+7714,Keystone Ins Grp,wkcomp,Workers Compensation,4,10,1998,2001,1,10,2010,40,0,0.0,0.0
+8168,Commerce Grp Inc,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,0,0.0,0.0
+8427,Farm Bureau Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,4,10547.0,10547.0
+8559,Millers Mut Ins Assoc,wkcomp,Workers Compensation,7,10,1998,2004,1,10,2013,70,1,10875.0,10875.0
+86,Allstate Ins Co Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,5,3397.0,3397.0
+8672,Protective Ins Grp,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,42614.0,42614.0
+9466,Lumber Ins Cos,wkcomp,Workers Compensation,3,10,1998,2000,1,10,2009,30,0,65814.0,65814.0
+965,Secura Ins Co,wkcomp,Workers Compensation,10,10,1998,2007,1,10,2016,100,1,263581.0,263581.0

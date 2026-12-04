@@ -1,0 +1,4 @@
+method,n,cov_90%,gap_pp_90%,med_width_90%,cov_95%,gap_pp_95%,med_width_95%
+Mack (raw log-normal),5076,38.8,51.2,1710,45.5,49.5,2167
+ODP Bootstrap (raw),5268,44.7,45.3,1650,50.6,44.4,1984
+CL/Mack/ODP + conformal (empirical),4210,94.1,4.1,13071,94.1,0.9,13071

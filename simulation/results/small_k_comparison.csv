@@ -1,0 +1,3 @@
+variant,coverage,median_width
+Exact (+infinity correction),0.95302,32.2810101505801
+Empirical (uncorrected),0.90436,26.469802147816186

@@ -1,0 +1,13 @@
+﻿method,type,alpha,nominal,n,finite_rate,emp_coverage,gap_pp,median_width
+ML+conformal [empirical],conformal_empirical,0.01,0.99,4210,1.0,0.9764845605700713,1.3515439429928722,15086.0
+ML+conformal [exact],conformal_exact,0.01,0.99,4210,0.0,1.0,1.0000000000000009,
+ML+conformal [weighted],conformal_weighted,0.01,0.99,4210,1.0,0.9764845605700713,1.3515439429928722,15086.0
+ML+conformal [empirical],conformal_empirical,0.05,0.95,4210,1.0,0.9764845605700713,2.6484560570071314,15086.0
+ML+conformal [exact],conformal_exact,0.05,0.95,4210,0.0,1.0,5.000000000000004,
+ML+conformal [weighted],conformal_weighted,0.05,0.95,4210,1.0,0.9764845605700713,2.6484560570071314,15086.0
+ML+conformal [empirical],conformal_empirical,0.1,0.9,4210,1.0,0.9764845605700713,7.648456057007125,15086.0
+ML+conformal [exact],conformal_exact,0.1,0.9,4210,0.0,1.0,9.999999999999998,
+ML+conformal [weighted],conformal_weighted,0.1,0.9,4210,1.0,0.9752969121140143,7.529691211401424,9517.000803389086
+ML+conformal [empirical],conformal_empirical,0.2,0.8,4210,1.0,0.9760095011876485,17.600950118764846,10072.999838061918
+ML+conformal [exact],conformal_exact,0.2,0.8,4210,0.7237529691211402,0.9961995249406176,19.619952494061753,14701.811351086148
+ML+conformal [weighted],conformal_weighted,0.2,0.8,4210,1.0,0.9653206650831354,16.532066508313537,6825.183404367728

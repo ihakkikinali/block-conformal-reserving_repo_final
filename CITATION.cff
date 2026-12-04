@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Conformal Calibration for Aggregate Claims Reserving: code and results"
+type: software
+version: "1.1.0"
+date-released: "2026-12-04"
+authors:
+  - family-names: "Kinalioglu"
+    given-names: "Ismail Hakki"
+    affiliation: "Department of Actuarial Sciences, Selçuk University"
+    email: "ismail.kinalioglu@selcuk.edu.tr"
+license: MIT
+keywords:
+  - claims reserving
+  - conformal prediction
+  - block conformal calibration
+  - model validation
+preferred-citation:
+  type: article
+  title: "Conformal Calibration for Aggregate Claims Reserving: Feasibility, Exchangeability, and Classical Benchmarks"
+  authors:
+    - family-names: "Kinalioglu"
+      given-names: "Ismail Hakki"
+  journal: "North American Actuarial Journal"

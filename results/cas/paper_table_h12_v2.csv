@@ -1,0 +1,17 @@
+﻿method,type,alpha,nominal,n,emp_coverage,gap_pp,median_width,finite_rate,paper_label
+Mack (raw log-normal),raw,0.2,0.8,5076,0.3187549251379039,48.124507486209616,1258.7230379280484,,Mack (raw log-normal)
+Mack (raw log-normal),raw,0.1,0.9,5076,0.3882978723404255,51.17021276595746,1709.901703836269,,Mack (raw log-normal)
+Mack (raw log-normal),raw,0.05,0.95,5076,0.4550827423167848,49.49172576832151,2167.080960975113,,Mack (raw log-normal)
+Mack (raw log-normal),raw,0.01,0.99,5076,0.5583136327817179,43.16863672182821,3221.77089398063,,Mack (raw log-normal)
+ODP Bootstrap (raw),raw,0.2,0.8,5268,0.3659832953682612,43.401670463173886,1281.7224192931358,,ODP Bootstrap (raw)
+ODP Bootstrap (raw),raw,0.1,0.9,5268,0.4470387243735763,45.29612756264237,1650.256196186042,,ODP Bootstrap (raw)
+ODP Bootstrap (raw),raw,0.05,0.95,5268,0.5062642369020501,44.37357630979498,1983.7661912249605,,ODP Bootstrap (raw)
+ODP Bootstrap (raw),raw,0.01,0.99,5268,0.5884586180713743,40.15413819286257,2567.360395246993,,ODP Bootstrap (raw)
+CL+conformal [empirical],conformal_empirical,0.2,0.8,4210,0.939667458432304,13.9667458432304,9673.92117764782,1.0,CL/Mack/ODP + conformal [empirical]
+CL+conformal [empirical],conformal_empirical,0.1,0.9,4210,0.9410926365795724,4.109263657957241,13070.695933556284,1.0,CL/Mack/ODP + conformal [empirical]
+CL+conformal [empirical],conformal_empirical,0.05,0.95,4210,0.9410926365795724,0.8907363420427528,13070.695933556284,1.0,CL/Mack/ODP + conformal [empirical]
+CL+conformal [empirical],conformal_empirical,0.01,0.99,4210,0.9410926365795724,4.890736342042756,13070.695933556284,1.0,CL/Mack/ODP + conformal [empirical]
+CL+conformal [weighted],conformal_weighted,0.2,0.8,4210,0.9294536817102138,12.945368171021377,7308.672824625602,1.0,CL/Mack/ODP + conformal [weighted]
+CL+conformal [weighted],conformal_weighted,0.1,0.9,4210,0.9399049881235154,3.99049881235154,9459.477517884989,1.0,CL/Mack/ODP + conformal [weighted]
+CL+conformal [weighted],conformal_weighted,0.05,0.95,4210,0.9410926365795724,0.8907363420427528,13070.695933556284,1.0,CL/Mack/ODP + conformal [weighted]
+CL+conformal [weighted],conformal_weighted,0.01,0.99,4210,0.9410926365795724,4.890736342042756,13070.695933556284,1.0,CL/Mack/ODP + conformal [weighted]
